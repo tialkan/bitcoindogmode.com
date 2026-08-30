@@ -1,0 +1,10 @@
+<!-- The hero chart at 16 pixels: a block, the tick where Bitcoin Core's relay
+     policy stops, and the bar that keeps going. Nothing else survives at
+     favicon size, and this is the one thing worth recognising. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="12" fill="#08090b" />
+  <rect x="8" y="17" width="48" height="12" rx="2" fill="#12151a" stroke="#2c323c" stroke-width="1" />
+  <rect x="8" y="35" width="46.8" height="12" rx="2" fill="#ff8a1f" />
+  <rect x="8" y="17" width="4.8" height="12" rx="2" fill="#5b6472" />
+  <rect x="12.3" y="32" width="1.4" height="18" fill="#e8e6e1" opacity="0.75" />
+</svg>
